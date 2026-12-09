@@ -1,6 +1,8 @@
 import React from 'react'
 import { FaFileDownload } from 'react-icons/fa'
 import { IoDocumentText } from 'react-icons/io5'
+import { Link } from 'react-router-dom'
+
 
 function Resume() {
   return (
@@ -25,6 +27,9 @@ function Resume() {
           </div>
 
           <div className="col-md-1"></div>
+        </div>
+        <div className='text-center mt-5'>
+          <Link to={'/resume-details'} style={{backgroundColor:'#85583d'}} className='btn text-light'>LET'S START</Link>
         </div>
       </div>
     </div>
